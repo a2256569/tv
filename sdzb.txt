@@ -1,6 +1,6 @@
 吉林酒店源,#genre#
 吉林都市,http://122.141.60.94:8888/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-吉林综艺,http://122.141.60.94:8888/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+吉林综艺文化,http://122.141.60.94:8888/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林影视,http://122.141.60.94:8888/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林生活,http://122.141.60.94:8888/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 吉林乡村,http://122.141.60.94:8888/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -8,12 +8,12 @@
 吉林教育,http://122.141.60.94:8888/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 延边卫视,http://122.141.60.94:8888/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 松原,http://122.141.60.94:8888/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-松原公共,http://122.141.60.94:8888/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+松原生活,http://122.141.60.94:8888/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 榆树综合,http://122.141.60.94:8888/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 
-CHC 动作电影,http://122.141.60.94:8888/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-CHC 高清电影,http://122.141.60.94:8888/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-CHC 家庭影院,http://122.141.60.94:8888/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC动作电影,http://122.141.60.94:8888/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC影迷电影,http://122.141.60.94:8888/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+CHC家庭影院,http://122.141.60.94:8888/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 
 CCTV1-综合,http://122.141.60.94:8888/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2-财经,http://122.141.60.94:8888/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -243,10 +243,10 @@ CCTV-6高清,http://123.191.113.93:5000/rtp/232.0.0.172:1234
 CCTV-7高清,http://123.191.113.93:5000/rtp/232.0.0.136:1234
 CCTV-8高清,http://123.191.113.93:5000/rtp/232.0.0.173:1234
 CCTV-9高清,http://123.191.113.93:5000/rtp/232.0.0.137:1234
-CCTV10高清,http://123.191.113.93:5000/rtp/232.0.0.138:1234
-CCTV11高清,http://123.191.113.93:5000/rtp/232.0.0.178:1234
-CCTV12高清,http://123.191.113.93:5000/rtp/232.0.0.139:1234
-CCTV13高清,http://123.191.113.93:5000/rtp/232.0.0.15:1234
+CCTV-10高清,http://123.191.113.93:5000/rtp/232.0.0.138:1234
+CCTV-11高清,http://123.191.113.93:5000/rtp/232.0.0.178:1234
+CCTV-12高清,http://123.191.113.93:5000/rtp/232.0.0.139:1234
+CCTV-13高清,http://123.191.113.93:5000/rtp/232.0.0.15:1234
 CCTV-14少儿,http://123.191.113.93:5000/rtp/232.0.0.140:1234
 CCTV-15音乐,http://123.191.113.93:5000/rtp/232.0.0.179:1234
 CCTV-16奥林匹克,http://123.191.113.93:5000/rtp/232.0.0.182:1234
